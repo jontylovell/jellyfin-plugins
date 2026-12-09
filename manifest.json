@@ -1,0 +1,135 @@
+[
+  {
+    "guid": "c51db872-5cb8-477d-bb46-34a96c2b1841",
+    "name": "BBC iPlayer",
+    "description": "BBC iPlayer on-demand catalogue and playback",
+    "overview": "BBC iPlayer on-demand catalogue and playback",
+    "owner": "jontylovell",
+    "category": "Channels",
+    "imageUrl": "https://raw.githubusercontent.com/jontylovell/jellyfin-plugins/main/images/bbc-iplayer.png",
+    "versions": [
+      {
+        "version": "0.0.1.0",
+        "changelog": "BBC iPlayer 0.0.1.0.",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://raw.githubusercontent.com/jontylovell/jellyfin-plugins/main/packages/Jellyfin.Plugin.BBCiPlayer_0.0.1.0.zip",
+        "checksum": "cd72e78624164cf8ff7c2c13ebdae7c8",
+        "timestamp": "2026-12-09T16:18:08.0000000Z"
+      }
+    ]
+  },
+  {
+    "guid": "936d6041-a54e-4a68-8a72-2f05de82ac2c",
+    "name": "Channel 4",
+    "description": "Channel 4 on-demand catalogue",
+    "overview": "Channel 4 on-demand catalogue",
+    "owner": "jontylovell",
+    "category": "Channels",
+    "imageUrl": "https://raw.githubusercontent.com/jontylovell/jellyfin-plugins/main/images/channel4.png",
+    "versions": [
+      {
+        "version": "0.0.1.0",
+        "changelog": "Channel 4 0.0.1.0.",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://raw.githubusercontent.com/jontylovell/jellyfin-plugins/main/packages/Jellyfin.Plugin.Channel4_0.0.1.0.zip",
+        "checksum": "0c8cb36ce63550ba4fa81867b2808217",
+        "timestamp": "2026-12-09T16:18:08.0000000Z"
+      }
+    ]
+  },
+  {
+    "guid": "1f3a6b06-eeff-48f1-a31f-78bb0a91066d",
+    "name": "Channel 5",
+    "description": "Channel 5 (My5) live channels and on-demand catalogue",
+    "overview": "Channel 5 (My5) live channels and on-demand catalogue",
+    "owner": "jontylovell",
+    "category": "Channels",
+    "imageUrl": "https://raw.githubusercontent.com/jontylovell/jellyfin-plugins/main/images/channel5.png",
+    "versions": [
+      {
+        "version": "0.0.1.0",
+        "changelog": "Channel 5 0.0.1.0.",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://raw.githubusercontent.com/jontylovell/jellyfin-plugins/main/packages/Jellyfin.Plugin.Channel5_0.0.1.0.zip",
+        "checksum": "9fb071cc13f312cb2d11b37ee45791c7",
+        "timestamp": "2026-12-09T16:18:08.0000000Z"
+      }
+    ]
+  },
+  {
+    "guid": "5b0c7f3e-2d6a-4c1e-9a8b-7e4f1d2c3b6a",
+    "name": "ClipMyHorse.TV",
+    "description": "ClipMyHorse.TV live events, archive and Academy",
+    "overview": "ClipMyHorse.TV live events, archive and Academy",
+    "owner": "jontylovell",
+    "category": "Channels",
+    "imageUrl": "https://raw.githubusercontent.com/jontylovell/jellyfin-plugins/main/images/clipmyhorse.png",
+    "versions": [
+      {
+        "version": "0.0.1.0",
+        "changelog": "ClipMyHorse.TV 0.0.1.0.",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://raw.githubusercontent.com/jontylovell/jellyfin-plugins/main/packages/Jellyfin.Plugin.ClipMyHorse_0.0.1.0.zip",
+        "checksum": "471ac9b73e005f2ab6fd29e822073a97",
+        "timestamp": "2026-12-09T16:18:08.0000000Z"
+      }
+    ]
+  },
+  {
+    "guid": "6cd36b6d-39e3-4f5c-9fe4-95b71c9dc269",
+    "name": "Great! Player",
+    "description": "Great! Player on-demand catalogue (films and TV)",
+    "overview": "Great! Player on-demand catalogue (films and TV)",
+    "owner": "jontylovell",
+    "category": "Channels",
+    "imageUrl": "https://raw.githubusercontent.com/jontylovell/jellyfin-plugins/main/images/great-player.png",
+    "versions": [
+      {
+        "version": "0.0.1.0",
+        "changelog": "Great! Player 0.0.1.0.",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://raw.githubusercontent.com/jontylovell/jellyfin-plugins/main/packages/Jellyfin.Plugin.GreatPlayer_0.0.1.0.zip",
+        "checksum": "17c5f2ffce76f23f68c2074f51c99e9e",
+        "timestamp": "2026-12-09T16:18:08.0000000Z"
+      }
+    ]
+  },
+  {
+    "guid": "f1a6b42e-8f2c-4a92-a769-623321ae4c67",
+    "name": "ITVX",
+    "description": "ITVX on-demand catalogue with Widevine playback in Chrome and Edge",
+    "overview": "ITVX on-demand catalogue with Widevine playback in Chrome and Edge",
+    "owner": "jontylovell",
+    "category": "Channels",
+    "imageUrl": "https://raw.githubusercontent.com/jontylovell/jellyfin-plugins/main/images/itvx.png",
+    "versions": [
+      {
+        "version": "0.0.2.0",
+        "changelog": "ITVX 0.0.2.0.",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://raw.githubusercontent.com/jontylovell/jellyfin-plugins/main/packages/Jellyfin.Plugin.ITVX_0.0.2.0.zip",
+        "checksum": "89f29bd2e1c7f93e427f328851985401",
+        "timestamp": "2026-12-09T16:18:08.0000000Z"
+      }
+    ]
+  },
+  {
+    "guid": "273eb2c6-765b-4308-b7ec-d5d977eb1247",
+    "name": "U",
+    "description": "U (formerly UKTV Play) live channels and on-demand catalogue",
+    "overview": "U (formerly UKTV Play) live channels and on-demand catalogue",
+    "owner": "jontylovell",
+    "category": "Channels",
+    "imageUrl": "https://raw.githubusercontent.com/jontylovell/jellyfin-plugins/main/images/u.png",
+    "versions": [
+      {
+        "version": "0.0.1.0",
+        "changelog": "U 0.0.1.0.",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://raw.githubusercontent.com/jontylovell/jellyfin-plugins/main/packages/Jellyfin.Plugin.U_0.0.1.0.zip",
+        "checksum": "c30dbcd087370c49cddfe68feba3ca52",
+        "timestamp": "2026-12-09T16:18:08.0000000Z"
+      }
+    ]
+  }
+]
