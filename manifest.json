@@ -14,7 +14,7 @@
         "targetAbi": "12.4.0.0",
         "sourceUrl": "https://raw.githubusercontent.com/jontylovell/jellyfin-plugins/main/packages/Jellyfin.Plugin.BBCiPlayer_0.0.1.1.zip",
         "checksum": "9e920c1e2efb171784200bc9c0b4a10b",
-        "timestamp": "2026-12-10T14:34:55.0000000Z"
+        "timestamp": "2026-12-10T14:42:58.0000000Z"
       }
     ]
   },
@@ -33,7 +33,7 @@
         "targetAbi": "12.4.0.0",
         "sourceUrl": "https://raw.githubusercontent.com/jontylovell/jellyfin-plugins/main/packages/Jellyfin.Plugin.Channel4_0.0.1.1.zip",
         "checksum": "94898b797f4d84a89c61c22f62f840aa",
-        "timestamp": "2026-12-10T14:34:55.0000000Z"
+        "timestamp": "2026-12-10T14:42:58.0000000Z"
       }
     ]
   },
@@ -52,7 +52,7 @@
         "targetAbi": "12.4.0.0",
         "sourceUrl": "https://raw.githubusercontent.com/jontylovell/jellyfin-plugins/main/packages/Jellyfin.Plugin.Channel5_0.0.1.0.zip",
         "checksum": "9fb071cc13f312cb2d11b37ee45791c7",
-        "timestamp": "2026-12-10T14:34:55.0000000Z"
+        "timestamp": "2026-12-10T14:42:58.0000000Z"
       }
     ]
   },
@@ -71,7 +71,7 @@
         "targetAbi": "12.4.0.0",
         "sourceUrl": "https://raw.githubusercontent.com/jontylovell/jellyfin-plugins/main/packages/Jellyfin.Plugin.ClipMyHorse_0.0.1.0.zip",
         "checksum": "471ac9b73e005f2ab6fd29e822073a97",
-        "timestamp": "2026-12-10T14:34:55.0000000Z"
+        "timestamp": "2026-12-10T14:42:58.0000000Z"
       }
     ]
   },
@@ -89,8 +89,8 @@
         "changelog": "Fix Continue Watching artwork: playable items now get their own Thumb (their landscape image) so the resume card shows the media image instead of climbing to the channel tile. Run Refresh Channels after updating.",
         "targetAbi": "12.4.0.0",
         "sourceUrl": "https://raw.githubusercontent.com/jontylovell/jellyfin-plugins/main/packages/Jellyfin.Plugin.GreatPlayer_0.0.1.6.zip",
-        "checksum": "767d6d5ec1bd2933585b80017a60449c",
-        "timestamp": "2026-12-10T14:34:55.0000000Z"
+        "checksum": "b71259555005f3466166693d2d9cc41a",
+        "timestamp": "2026-12-10T14:42:58.0000000Z"
       }
     ]
   },
@@ -108,8 +108,8 @@
         "changelog": "On-demand 1080p + protected US titles: request L1 (hardware Widevine) so ITV serves the full-resolution and output-protected (HDCP) renditions, and the player asks the browser for an L1 CDM. Devices with L1 play 1080p; devices without fall back to the SD rendition. Needs a hardware-DRM-capable browser (Chrome/Edge).",
         "targetAbi": "12.4.0.0",
         "sourceUrl": "https://raw.githubusercontent.com/jontylovell/jellyfin-plugins/main/packages/Jellyfin.Plugin.ITVX_0.0.2.5.zip",
-        "checksum": "b75673ff4bb055d8e4a02d44958cfc9b",
-        "timestamp": "2026-12-10T14:34:55.0000000Z"
+        "checksum": "8ab36385d52c10113b894aca5cf264bc",
+        "timestamp": "2026-12-10T14:42:58.0000000Z"
       }
     ]
   },
@@ -128,7 +128,7 @@
         "targetAbi": "12.4.0.0",
         "sourceUrl": "https://raw.githubusercontent.com/jontylovell/jellyfin-plugins/main/packages/Jellyfin.Plugin.U_0.0.1.5.zip",
         "checksum": "e262296e191da14ef0ff71d80a5ff23b",
-        "timestamp": "2026-12-10T14:34:55.0000000Z"
+        "timestamp": "2026-12-10T14:42:58.0000000Z"
       }
     ]
   }
