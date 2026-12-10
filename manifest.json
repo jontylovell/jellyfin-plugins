@@ -14,7 +14,7 @@
         "targetAbi": "12.4.0.0",
         "sourceUrl": "https://raw.githubusercontent.com/jontylovell/jellyfin-plugins/main/packages/Jellyfin.Plugin.BBCiPlayer_0.0.1.1.zip",
         "checksum": "9e920c1e2efb171784200bc9c0b4a10b",
-        "timestamp": "2026-12-10T11:36:47.0000000Z"
+        "timestamp": "2026-12-10T11:51:24.0000000Z"
       }
     ]
   },
@@ -33,7 +33,7 @@
         "targetAbi": "12.4.0.0",
         "sourceUrl": "https://raw.githubusercontent.com/jontylovell/jellyfin-plugins/main/packages/Jellyfin.Plugin.Channel4_0.0.1.1.zip",
         "checksum": "94898b797f4d84a89c61c22f62f840aa",
-        "timestamp": "2026-12-10T11:36:47.0000000Z"
+        "timestamp": "2026-12-10T11:51:24.0000000Z"
       }
     ]
   },
@@ -52,7 +52,7 @@
         "targetAbi": "12.4.0.0",
         "sourceUrl": "https://raw.githubusercontent.com/jontylovell/jellyfin-plugins/main/packages/Jellyfin.Plugin.Channel5_0.0.1.0.zip",
         "checksum": "9fb071cc13f312cb2d11b37ee45791c7",
-        "timestamp": "2026-12-10T11:36:47.0000000Z"
+        "timestamp": "2026-12-10T11:51:24.0000000Z"
       }
     ]
   },
@@ -71,7 +71,7 @@
         "targetAbi": "12.4.0.0",
         "sourceUrl": "https://raw.githubusercontent.com/jontylovell/jellyfin-plugins/main/packages/Jellyfin.Plugin.ClipMyHorse_0.0.1.0.zip",
         "checksum": "471ac9b73e005f2ab6fd29e822073a97",
-        "timestamp": "2026-12-10T11:36:47.0000000Z"
+        "timestamp": "2026-12-10T11:51:24.0000000Z"
       }
     ]
   },
@@ -90,7 +90,7 @@
         "targetAbi": "12.4.0.0",
         "sourceUrl": "https://raw.githubusercontent.com/jontylovell/jellyfin-plugins/main/packages/Jellyfin.Plugin.GreatPlayer_0.0.1.5.zip",
         "checksum": "9a4512e82d910a6d2676e5b30e5064c2",
-        "timestamp": "2026-12-10T11:36:47.0000000Z"
+        "timestamp": "2026-12-10T11:51:24.0000000Z"
       }
     ]
   },
@@ -109,26 +109,26 @@
         "targetAbi": "12.4.0.0",
         "sourceUrl": "https://raw.githubusercontent.com/jontylovell/jellyfin-plugins/main/packages/Jellyfin.Plugin.ITVX_0.0.2.1.zip",
         "checksum": "844544441d85f85b90a3802fca97ccc0",
-        "timestamp": "2026-12-10T11:36:47.0000000Z"
+        "timestamp": "2026-12-10T11:51:24.0000000Z"
       }
     ]
   },
   {
     "guid": "273eb2c6-765b-4308-b7ec-d5d977eb1247",
     "name": "U",
-    "description": "U (formerly UKTV Play) live channels and on-demand catalogue",
-    "overview": "U (formerly UKTV Play) live channels and on-demand catalogue",
+    "description": "U (formerly UKTV Play) on-demand catalogue",
+    "overview": "U (formerly UKTV Play) on-demand catalogue",
     "owner": "jontylovell",
     "category": "Channels",
     "imageUrl": "https://raw.githubusercontent.com/jontylovell/jellyfin-plugins/main/images/u.png",
     "versions": [
       {
-        "version": "0.0.1.3",
-        "changelog": "Live TV now works in the current (v10) U session: the live user id is taken from the session's resourceReference, which the authenticate response actually returns (there is no accountId). On Demand unchanged.",
+        "version": "0.0.1.4",
+        "changelog": "Removed the Live TV tile: U has retired its live streaming service, so the plugin is now On Demand only.",
         "targetAbi": "12.4.0.0",
-        "sourceUrl": "https://raw.githubusercontent.com/jontylovell/jellyfin-plugins/main/packages/Jellyfin.Plugin.U_0.0.1.3.zip",
-        "checksum": "3da6a91af22bb655d2dda551d765e856",
-        "timestamp": "2026-12-10T11:36:47.0000000Z"
+        "sourceUrl": "https://raw.githubusercontent.com/jontylovell/jellyfin-plugins/main/packages/Jellyfin.Plugin.U_0.0.1.4.zip",
+        "checksum": "b68935afb83552179b6d9aa69577b8b8",
+        "timestamp": "2026-12-10T11:51:24.0000000Z"
       }
     ]
   }
