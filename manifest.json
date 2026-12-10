@@ -14,7 +14,7 @@
         "targetAbi": "12.4.0.0",
         "sourceUrl": "https://raw.githubusercontent.com/jontylovell/jellyfin-plugins/main/packages/Jellyfin.Plugin.BBCiPlayer_0.0.1.1.zip",
         "checksum": "9e920c1e2efb171784200bc9c0b4a10b",
-        "timestamp": "2026-12-10T11:51:24.0000000Z"
+        "timestamp": "2026-12-10T12:04:49.0000000Z"
       }
     ]
   },
@@ -33,7 +33,7 @@
         "targetAbi": "12.4.0.0",
         "sourceUrl": "https://raw.githubusercontent.com/jontylovell/jellyfin-plugins/main/packages/Jellyfin.Plugin.Channel4_0.0.1.1.zip",
         "checksum": "94898b797f4d84a89c61c22f62f840aa",
-        "timestamp": "2026-12-10T11:51:24.0000000Z"
+        "timestamp": "2026-12-10T12:04:49.0000000Z"
       }
     ]
   },
@@ -52,7 +52,7 @@
         "targetAbi": "12.4.0.0",
         "sourceUrl": "https://raw.githubusercontent.com/jontylovell/jellyfin-plugins/main/packages/Jellyfin.Plugin.Channel5_0.0.1.0.zip",
         "checksum": "9fb071cc13f312cb2d11b37ee45791c7",
-        "timestamp": "2026-12-10T11:51:24.0000000Z"
+        "timestamp": "2026-12-10T12:04:49.0000000Z"
       }
     ]
   },
@@ -71,7 +71,7 @@
         "targetAbi": "12.4.0.0",
         "sourceUrl": "https://raw.githubusercontent.com/jontylovell/jellyfin-plugins/main/packages/Jellyfin.Plugin.ClipMyHorse_0.0.1.0.zip",
         "checksum": "471ac9b73e005f2ab6fd29e822073a97",
-        "timestamp": "2026-12-10T11:51:24.0000000Z"
+        "timestamp": "2026-12-10T12:04:49.0000000Z"
       }
     ]
   },
@@ -89,8 +89,8 @@
         "changelog": "Film categories and collections now use their bundled 640x400 tile instead of the API's generic artwork (the real fix: these rows are built in the catalogue Entry path, which was ignoring the tiles).",
         "targetAbi": "12.4.0.0",
         "sourceUrl": "https://raw.githubusercontent.com/jontylovell/jellyfin-plugins/main/packages/Jellyfin.Plugin.GreatPlayer_0.0.1.5.zip",
-        "checksum": "9a4512e82d910a6d2676e5b30e5064c2",
-        "timestamp": "2026-12-10T11:51:24.0000000Z"
+        "checksum": "e272a4f1ff585919a2f246481b9d96be",
+        "timestamp": "2026-12-10T12:04:49.0000000Z"
       }
     ]
   },
@@ -104,12 +104,12 @@
     "imageUrl": "https://raw.githubusercontent.com/jontylovell/jellyfin-plugins/main/images/itvx.png",
     "versions": [
       {
-        "version": "0.0.2.1",
-        "changelog": "Category folders now list every title tagged with that category, not only those whose first-sorted genre matched. (Sign-in still requires reaching Jellyfin over trusted HTTPS.)",
+        "version": "0.0.2.2",
+        "changelog": "Sign-in resilience: if ITV's edge refuses one request profile with HTTP 403, retry with the alternate profile, so password and TV-code sign-in recover from a one-sided WAF block. ITV's 403 body is now logged for diagnosis.",
         "targetAbi": "12.4.0.0",
-        "sourceUrl": "https://raw.githubusercontent.com/jontylovell/jellyfin-plugins/main/packages/Jellyfin.Plugin.ITVX_0.0.2.1.zip",
-        "checksum": "844544441d85f85b90a3802fca97ccc0",
-        "timestamp": "2026-12-10T11:51:24.0000000Z"
+        "sourceUrl": "https://raw.githubusercontent.com/jontylovell/jellyfin-plugins/main/packages/Jellyfin.Plugin.ITVX_0.0.2.2.zip",
+        "checksum": "b678f8ce24a97a1e9caceb95341cb126",
+        "timestamp": "2026-12-10T12:04:49.0000000Z"
       }
     ]
   },
@@ -127,8 +127,8 @@
         "changelog": "Removed the Live TV tile: U has retired its live streaming service, so the plugin is now On Demand only.",
         "targetAbi": "12.4.0.0",
         "sourceUrl": "https://raw.githubusercontent.com/jontylovell/jellyfin-plugins/main/packages/Jellyfin.Plugin.U_0.0.1.4.zip",
-        "checksum": "b68935afb83552179b6d9aa69577b8b8",
-        "timestamp": "2026-12-10T11:51:24.0000000Z"
+        "checksum": "b13847014d27231613a61ecfe3435e33",
+        "timestamp": "2026-12-10T12:04:49.0000000Z"
       }
     ]
   }
