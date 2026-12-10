@@ -14,7 +14,7 @@
         "targetAbi": "12.4.0.0",
         "sourceUrl": "https://raw.githubusercontent.com/jontylovell/jellyfin-plugins/main/packages/Jellyfin.Plugin.BBCiPlayer_0.0.1.1.zip",
         "checksum": "9e920c1e2efb171784200bc9c0b4a10b",
-        "timestamp": "2026-12-10T12:38:45.0000000Z"
+        "timestamp": "2026-12-10T13:09:31.0000000Z"
       }
     ]
   },
@@ -33,7 +33,7 @@
         "targetAbi": "12.4.0.0",
         "sourceUrl": "https://raw.githubusercontent.com/jontylovell/jellyfin-plugins/main/packages/Jellyfin.Plugin.Channel4_0.0.1.1.zip",
         "checksum": "94898b797f4d84a89c61c22f62f840aa",
-        "timestamp": "2026-12-10T12:38:45.0000000Z"
+        "timestamp": "2026-12-10T13:09:31.0000000Z"
       }
     ]
   },
@@ -52,7 +52,7 @@
         "targetAbi": "12.4.0.0",
         "sourceUrl": "https://raw.githubusercontent.com/jontylovell/jellyfin-plugins/main/packages/Jellyfin.Plugin.Channel5_0.0.1.0.zip",
         "checksum": "9fb071cc13f312cb2d11b37ee45791c7",
-        "timestamp": "2026-12-10T12:38:45.0000000Z"
+        "timestamp": "2026-12-10T13:09:31.0000000Z"
       }
     ]
   },
@@ -71,7 +71,7 @@
         "targetAbi": "12.4.0.0",
         "sourceUrl": "https://raw.githubusercontent.com/jontylovell/jellyfin-plugins/main/packages/Jellyfin.Plugin.ClipMyHorse_0.0.1.0.zip",
         "checksum": "471ac9b73e005f2ab6fd29e822073a97",
-        "timestamp": "2026-12-10T12:38:45.0000000Z"
+        "timestamp": "2026-12-10T13:09:31.0000000Z"
       }
     ]
   },
@@ -90,7 +90,7 @@
         "targetAbi": "12.4.0.0",
         "sourceUrl": "https://raw.githubusercontent.com/jontylovell/jellyfin-plugins/main/packages/Jellyfin.Plugin.GreatPlayer_0.0.1.5.zip",
         "checksum": "e272a4f1ff585919a2f246481b9d96be",
-        "timestamp": "2026-12-10T12:38:45.0000000Z"
+        "timestamp": "2026-12-10T13:09:31.0000000Z"
       }
     ]
   },
@@ -104,12 +104,12 @@
     "imageUrl": "https://raw.githubusercontent.com/jontylovell/jellyfin-plugins/main/images/itvx.png",
     "versions": [
       {
-        "version": "0.0.2.3",
-        "changelog": "Fix sign-in: remove the spoofed browser User-Agent and itv.com Origin/Referer added on 6 Dec that made ITV's Akamai edge return 'Access Denied'. Both email/password and TV-code sign-in now send the honest app request that worked before. No browser profile, no 403-retry.",
+        "version": "0.0.2.4",
+        "changelog": "Remove the email/password sign-in panel: ITV blocks server-side password login at its Akamai edge for all non-browser clients (confirmed against the viwX Kodi add-on), so it can never succeed. Sign in with the TV code / QR code, which works. Also removed the dead browser-compatibility toggle.",
         "targetAbi": "12.4.0.0",
-        "sourceUrl": "https://raw.githubusercontent.com/jontylovell/jellyfin-plugins/main/packages/Jellyfin.Plugin.ITVX_0.0.2.3.zip",
-        "checksum": "bd25751f03e6b2228b8c0420c418883d",
-        "timestamp": "2026-12-10T12:38:45.0000000Z"
+        "sourceUrl": "https://raw.githubusercontent.com/jontylovell/jellyfin-plugins/main/packages/Jellyfin.Plugin.ITVX_0.0.2.4.zip",
+        "checksum": "107fc9e33b85eb9fa9e50d13d8a385cd",
+        "timestamp": "2026-12-10T13:09:31.0000000Z"
       }
     ]
   },
@@ -128,7 +128,7 @@
         "targetAbi": "12.4.0.0",
         "sourceUrl": "https://raw.githubusercontent.com/jontylovell/jellyfin-plugins/main/packages/Jellyfin.Plugin.U_0.0.1.5.zip",
         "checksum": "e262296e191da14ef0ff71d80a5ff23b",
-        "timestamp": "2026-12-10T12:38:45.0000000Z"
+        "timestamp": "2026-12-10T13:09:31.0000000Z"
       }
     ]
   }
