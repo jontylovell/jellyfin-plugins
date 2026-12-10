@@ -13,8 +13,8 @@
         "changelog": "Category folders (e.g. Films) now list every title tagged with that category, not only those whose first-sorted genre matched.",
         "targetAbi": "12.4.0.0",
         "sourceUrl": "https://raw.githubusercontent.com/jontylovell/jellyfin-plugins/main/packages/Jellyfin.Plugin.BBCiPlayer_0.0.1.1.zip",
-        "checksum": "37b557def4093ea5af6a3efe319dcd66",
-        "timestamp": "2026-12-09T20:20:50.0000000Z"
+        "checksum": "9e920c1e2efb171784200bc9c0b4a10b",
+        "timestamp": "2026-12-10T09:38:10.0000000Z"
       }
     ]
   },
@@ -32,8 +32,8 @@
         "changelog": "Category folders now list every title tagged with that category, not only those whose first-sorted genre matched.",
         "targetAbi": "12.4.0.0",
         "sourceUrl": "https://raw.githubusercontent.com/jontylovell/jellyfin-plugins/main/packages/Jellyfin.Plugin.Channel4_0.0.1.1.zip",
-        "checksum": "6c3877e603c7e3d30652194fcf0a00f7",
-        "timestamp": "2026-12-09T20:20:50.0000000Z"
+        "checksum": "94898b797f4d84a89c61c22f62f840aa",
+        "timestamp": "2026-12-10T09:38:10.0000000Z"
       }
     ]
   },
@@ -52,7 +52,7 @@
         "targetAbi": "12.4.0.0",
         "sourceUrl": "https://raw.githubusercontent.com/jontylovell/jellyfin-plugins/main/packages/Jellyfin.Plugin.Channel5_0.0.1.0.zip",
         "checksum": "9fb071cc13f312cb2d11b37ee45791c7",
-        "timestamp": "2026-12-09T20:20:50.0000000Z"
+        "timestamp": "2026-12-10T09:38:10.0000000Z"
       }
     ]
   },
@@ -71,7 +71,7 @@
         "targetAbi": "12.4.0.0",
         "sourceUrl": "https://raw.githubusercontent.com/jontylovell/jellyfin-plugins/main/packages/Jellyfin.Plugin.ClipMyHorse_0.0.1.0.zip",
         "checksum": "471ac9b73e005f2ab6fd29e822073a97",
-        "timestamp": "2026-12-09T20:20:50.0000000Z"
+        "timestamp": "2026-12-10T09:38:10.0000000Z"
       }
     ]
   },
@@ -85,12 +85,12 @@
     "imageUrl": "https://raw.githubusercontent.com/jontylovell/jellyfin-plugins/main/images/great-player.png",
     "versions": [
       {
-        "version": "0.0.1.1",
-        "changelog": "Collection and film-category rows now show artwork (from each collection's header or first title).",
+        "version": "0.0.1.2",
+        "changelog": "Collection and film-category rows now show their own tile artwork.",
         "targetAbi": "12.4.0.0",
-        "sourceUrl": "https://raw.githubusercontent.com/jontylovell/jellyfin-plugins/main/packages/Jellyfin.Plugin.GreatPlayer_0.0.1.1.zip",
-        "checksum": "c9f83e1ea5c43b5c3e8e768e4b705baf",
-        "timestamp": "2026-12-09T20:20:50.0000000Z"
+        "sourceUrl": "https://raw.githubusercontent.com/jontylovell/jellyfin-plugins/main/packages/Jellyfin.Plugin.GreatPlayer_0.0.1.2.zip",
+        "checksum": "b2ce19d21734ee60909978774d5f2dac",
+        "timestamp": "2026-12-10T09:38:10.0000000Z"
       }
     ]
   },
@@ -108,8 +108,8 @@
         "changelog": "Category folders now list every title tagged with that category, not only those whose first-sorted genre matched. (Sign-in still requires reaching Jellyfin over trusted HTTPS.)",
         "targetAbi": "12.4.0.0",
         "sourceUrl": "https://raw.githubusercontent.com/jontylovell/jellyfin-plugins/main/packages/Jellyfin.Plugin.ITVX_0.0.2.1.zip",
-        "checksum": "84aa3fedcde3a97c530f37ed666a8922",
-        "timestamp": "2026-12-09T20:20:50.0000000Z"
+        "checksum": "844544441d85f85b90a3802fca97ccc0",
+        "timestamp": "2026-12-10T09:38:10.0000000Z"
       }
     ]
   },
@@ -123,12 +123,12 @@
     "imageUrl": "https://raw.githubusercontent.com/jontylovell/jellyfin-plugins/main/images/u.png",
     "versions": [
       {
-        "version": "0.0.1.1",
-        "changelog": "Live TV playback fixed (SimpleStream chain no longer depends on the retired SC-token service); corrected swapped Live TV / On Demand tile artwork.",
+        "version": "0.0.1.2",
+        "changelog": "Live TV: capture the MPP accountId reliably (from the sign-in response or the session token) so live playback works after signing in. On Demand unchanged.",
         "targetAbi": "12.4.0.0",
-        "sourceUrl": "https://raw.githubusercontent.com/jontylovell/jellyfin-plugins/main/packages/Jellyfin.Plugin.U_0.0.1.1.zip",
-        "checksum": "94bf59aca47585ff76639681aceb7e06",
-        "timestamp": "2026-12-09T20:20:50.0000000Z"
+        "sourceUrl": "https://raw.githubusercontent.com/jontylovell/jellyfin-plugins/main/packages/Jellyfin.Plugin.U_0.0.1.2.zip",
+        "checksum": "7334f2aba90e63e80197580d516fcefa",
+        "timestamp": "2026-12-10T09:38:10.0000000Z"
       }
     ]
   }
