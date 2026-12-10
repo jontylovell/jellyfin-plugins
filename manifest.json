@@ -14,7 +14,7 @@
         "targetAbi": "12.4.0.0",
         "sourceUrl": "https://raw.githubusercontent.com/jontylovell/jellyfin-plugins/main/packages/Jellyfin.Plugin.BBCiPlayer_0.0.1.1.zip",
         "checksum": "9e920c1e2efb171784200bc9c0b4a10b",
-        "timestamp": "2026-12-10T10:52:00.0000000Z"
+        "timestamp": "2026-12-10T11:36:47.0000000Z"
       }
     ]
   },
@@ -33,7 +33,7 @@
         "targetAbi": "12.4.0.0",
         "sourceUrl": "https://raw.githubusercontent.com/jontylovell/jellyfin-plugins/main/packages/Jellyfin.Plugin.Channel4_0.0.1.1.zip",
         "checksum": "94898b797f4d84a89c61c22f62f840aa",
-        "timestamp": "2026-12-10T10:52:00.0000000Z"
+        "timestamp": "2026-12-10T11:36:47.0000000Z"
       }
     ]
   },
@@ -52,7 +52,7 @@
         "targetAbi": "12.4.0.0",
         "sourceUrl": "https://raw.githubusercontent.com/jontylovell/jellyfin-plugins/main/packages/Jellyfin.Plugin.Channel5_0.0.1.0.zip",
         "checksum": "9fb071cc13f312cb2d11b37ee45791c7",
-        "timestamp": "2026-12-10T10:52:00.0000000Z"
+        "timestamp": "2026-12-10T11:36:47.0000000Z"
       }
     ]
   },
@@ -71,7 +71,7 @@
         "targetAbi": "12.4.0.0",
         "sourceUrl": "https://raw.githubusercontent.com/jontylovell/jellyfin-plugins/main/packages/Jellyfin.Plugin.ClipMyHorse_0.0.1.0.zip",
         "checksum": "471ac9b73e005f2ab6fd29e822073a97",
-        "timestamp": "2026-12-10T10:52:00.0000000Z"
+        "timestamp": "2026-12-10T11:36:47.0000000Z"
       }
     ]
   },
@@ -85,12 +85,12 @@
     "imageUrl": "https://raw.githubusercontent.com/jontylovell/jellyfin-plugins/main/images/great-player.png",
     "versions": [
       {
-        "version": "0.0.1.4",
-        "changelog": "Category and collection rows now carry their 640x400 tile as a menu image (like the other plugins) and force it onto every row, so each shows its own landscape artwork instead of one cropped square.",
+        "version": "0.0.1.5",
+        "changelog": "Film categories and collections now use their bundled 640x400 tile instead of the API's generic artwork (the real fix: these rows are built in the catalogue Entry path, which was ignoring the tiles).",
         "targetAbi": "12.4.0.0",
-        "sourceUrl": "https://raw.githubusercontent.com/jontylovell/jellyfin-plugins/main/packages/Jellyfin.Plugin.GreatPlayer_0.0.1.4.zip",
-        "checksum": "5d9b936a3e99da421152db426c6bb083",
-        "timestamp": "2026-12-10T10:52:00.0000000Z"
+        "sourceUrl": "https://raw.githubusercontent.com/jontylovell/jellyfin-plugins/main/packages/Jellyfin.Plugin.GreatPlayer_0.0.1.5.zip",
+        "checksum": "9a4512e82d910a6d2676e5b30e5064c2",
+        "timestamp": "2026-12-10T11:36:47.0000000Z"
       }
     ]
   },
@@ -109,7 +109,7 @@
         "targetAbi": "12.4.0.0",
         "sourceUrl": "https://raw.githubusercontent.com/jontylovell/jellyfin-plugins/main/packages/Jellyfin.Plugin.ITVX_0.0.2.1.zip",
         "checksum": "844544441d85f85b90a3802fca97ccc0",
-        "timestamp": "2026-12-10T10:52:00.0000000Z"
+        "timestamp": "2026-12-10T11:36:47.0000000Z"
       }
     ]
   },
@@ -128,7 +128,7 @@
         "targetAbi": "12.4.0.0",
         "sourceUrl": "https://raw.githubusercontent.com/jontylovell/jellyfin-plugins/main/packages/Jellyfin.Plugin.U_0.0.1.3.zip",
         "checksum": "3da6a91af22bb655d2dda551d765e856",
-        "timestamp": "2026-12-10T10:52:00.0000000Z"
+        "timestamp": "2026-12-10T11:36:47.0000000Z"
       }
     ]
   }
