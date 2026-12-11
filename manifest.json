@@ -9,12 +9,12 @@
     "imageUrl": "https://raw.githubusercontent.com/jontylovell/jellyfin-plugins/main/images/bbc-iplayer.png",
     "versions": [
       {
-        "version": "0.0.1.1",
-        "changelog": "Category folders (e.g. Films) now list every title tagged with that category, not only those whose first-sorted genre matched.",
+        "version": "0.0.1.2",
+        "changelog": "Shared DRM hook v6: protected titles now play in the Jellyfin TV apps (LG webOS / Samsung Tizen), and hardware (L1) Widevine is requested for HD when the programme has an SD fallback.",
         "targetAbi": "12.4.0.0",
-        "sourceUrl": "https://raw.githubusercontent.com/jontylovell/jellyfin-plugins/main/packages/Jellyfin.Plugin.BBCiPlayer_0.0.1.1.zip",
-        "checksum": "9e920c1e2efb171784200bc9c0b4a10b",
-        "timestamp": "2026-12-10T14:42:58.0000000Z"
+        "sourceUrl": "https://raw.githubusercontent.com/jontylovell/jellyfin-plugins/main/packages/Jellyfin.Plugin.BBCiPlayer_0.0.1.2.zip",
+        "checksum": "bb599b33160e63a2c8ca1c013f649f38",
+        "timestamp": "2026-12-11T14:52:33.0000000Z"
       }
     ]
   },
@@ -28,12 +28,12 @@
     "imageUrl": "https://raw.githubusercontent.com/jontylovell/jellyfin-plugins/main/images/channel4.png",
     "versions": [
       {
-        "version": "0.0.1.1",
-        "changelog": "Category folders now list every title tagged with that category, not only those whose first-sorted genre matched.",
+        "version": "0.0.1.2",
+        "changelog": "Shared DRM hook v6: protected titles now play in the Jellyfin TV apps (LG webOS / Samsung Tizen), and hardware (L1) Widevine is requested for HD when the programme has an SD fallback.",
         "targetAbi": "12.4.0.0",
-        "sourceUrl": "https://raw.githubusercontent.com/jontylovell/jellyfin-plugins/main/packages/Jellyfin.Plugin.Channel4_0.0.1.1.zip",
-        "checksum": "94898b797f4d84a89c61c22f62f840aa",
-        "timestamp": "2026-12-10T14:42:58.0000000Z"
+        "sourceUrl": "https://raw.githubusercontent.com/jontylovell/jellyfin-plugins/main/packages/Jellyfin.Plugin.Channel4_0.0.1.2.zip",
+        "checksum": "ea5ec913e53d0fab7f5476580513c97f",
+        "timestamp": "2026-12-11T14:52:33.0000000Z"
       }
     ]
   },
@@ -47,12 +47,12 @@
     "imageUrl": "https://raw.githubusercontent.com/jontylovell/jellyfin-plugins/main/images/channel5.png",
     "versions": [
       {
-        "version": "0.0.1.0",
-        "changelog": "Channel 5 0.0.1.0.",
+        "version": "0.0.1.1",
+        "changelog": "Shared DRM hook v6: protected titles now play in the Jellyfin TV apps (LG webOS / Samsung Tizen), and hardware (L1) Widevine is requested for HD when the programme has an SD fallback.",
         "targetAbi": "12.4.0.0",
-        "sourceUrl": "https://raw.githubusercontent.com/jontylovell/jellyfin-plugins/main/packages/Jellyfin.Plugin.Channel5_0.0.1.0.zip",
-        "checksum": "9fb071cc13f312cb2d11b37ee45791c7",
-        "timestamp": "2026-12-10T14:42:58.0000000Z"
+        "sourceUrl": "https://raw.githubusercontent.com/jontylovell/jellyfin-plugins/main/packages/Jellyfin.Plugin.Channel5_0.0.1.1.zip",
+        "checksum": "e92aa494602e7002a6bbb253d6921ef8",
+        "timestamp": "2026-12-11T14:52:33.0000000Z"
       }
     ]
   },
@@ -66,12 +66,12 @@
     "imageUrl": "https://raw.githubusercontent.com/jontylovell/jellyfin-plugins/main/images/clipmyhorse.png",
     "versions": [
       {
-        "version": "0.0.1.0",
-        "changelog": "ClipMyHorse.TV 0.0.1.0.",
+        "version": "0.0.1.1",
+        "changelog": "Shared DRM hook v6: protected titles now play in the Jellyfin TV apps (LG webOS / Samsung Tizen), and hardware (L1) Widevine is requested for HD when the programme has an SD fallback.",
         "targetAbi": "12.4.0.0",
-        "sourceUrl": "https://raw.githubusercontent.com/jontylovell/jellyfin-plugins/main/packages/Jellyfin.Plugin.ClipMyHorse_0.0.1.0.zip",
-        "checksum": "471ac9b73e005f2ab6fd29e822073a97",
-        "timestamp": "2026-12-10T14:42:58.0000000Z"
+        "sourceUrl": "https://raw.githubusercontent.com/jontylovell/jellyfin-plugins/main/packages/Jellyfin.Plugin.ClipMyHorse_0.0.1.1.zip",
+        "checksum": "f1f400136936e18921ce382b848244db",
+        "timestamp": "2026-12-11T14:52:33.0000000Z"
       }
     ]
   },
@@ -85,12 +85,12 @@
     "imageUrl": "https://raw.githubusercontent.com/jontylovell/jellyfin-plugins/main/images/great-player.png",
     "versions": [
       {
-        "version": "0.0.1.6",
-        "changelog": "Fix Continue Watching artwork: playable items now get their own Thumb (their landscape image) so the resume card shows the media image instead of climbing to the channel tile. Run Refresh Channels after updating.",
+        "version": "0.0.1.7",
+        "changelog": "Shared DRM hook v6: protected titles now play in the Jellyfin TV apps (LG webOS / Samsung Tizen), and hardware (L1) Widevine is requested for HD when the programme has an SD fallback.",
         "targetAbi": "12.4.0.0",
-        "sourceUrl": "https://raw.githubusercontent.com/jontylovell/jellyfin-plugins/main/packages/Jellyfin.Plugin.GreatPlayer_0.0.1.6.zip",
-        "checksum": "b71259555005f3466166693d2d9cc41a",
-        "timestamp": "2026-12-10T14:42:58.0000000Z"
+        "sourceUrl": "https://raw.githubusercontent.com/jontylovell/jellyfin-plugins/main/packages/Jellyfin.Plugin.GreatPlayer_0.0.1.7.zip",
+        "checksum": "33565a1708880d9128be2cd525e2cda2",
+        "timestamp": "2026-12-11T14:52:33.0000000Z"
       }
     ]
   },
@@ -104,12 +104,12 @@
     "imageUrl": "https://raw.githubusercontent.com/jontylovell/jellyfin-plugins/main/images/itvx.png",
     "versions": [
       {
-        "version": "0.0.2.5",
-        "changelog": "On-demand 1080p + protected US titles: request L1 (hardware Widevine) so ITV serves the full-resolution and output-protected (HDCP) renditions, and the player asks the browser for an L1 CDM. Devices with L1 play 1080p; devices without fall back to the SD rendition. Needs a hardware-DRM-capable browser (Chrome/Edge).",
+        "version": "0.0.2.6",
+        "changelog": "Shared DRM hook v6: protected titles now play in the Jellyfin TV apps (LG webOS / Samsung Tizen), and hardware (L1) Widevine is requested for HD when the programme has an SD fallback.",
         "targetAbi": "12.4.0.0",
-        "sourceUrl": "https://raw.githubusercontent.com/jontylovell/jellyfin-plugins/main/packages/Jellyfin.Plugin.ITVX_0.0.2.5.zip",
-        "checksum": "8ab36385d52c10113b894aca5cf264bc",
-        "timestamp": "2026-12-10T14:42:58.0000000Z"
+        "sourceUrl": "https://raw.githubusercontent.com/jontylovell/jellyfin-plugins/main/packages/Jellyfin.Plugin.ITVX_0.0.2.6.zip",
+        "checksum": "066f0470ed31bf3af1c7d5e2dee813c5",
+        "timestamp": "2026-12-11T14:52:33.0000000Z"
       }
     ]
   },
@@ -123,12 +123,12 @@
     "imageUrl": "https://raw.githubusercontent.com/jontylovell/jellyfin-plugins/main/images/u.png",
     "versions": [
       {
-        "version": "0.0.1.5",
-        "changelog": "Live TV tile removed for real: the channel-cache key (DataVersion) is bumped so Jellyfin rebuilds the menu without the Live tile. Run Dashboard > Scheduled Tasks > Refresh Channels after updating.",
+        "version": "0.0.1.6",
+        "changelog": "Shared DRM hook v6: protected titles now play in the Jellyfin TV apps (LG webOS / Samsung Tizen), and hardware (L1) Widevine is requested for HD when the programme has an SD fallback.",
         "targetAbi": "12.4.0.0",
-        "sourceUrl": "https://raw.githubusercontent.com/jontylovell/jellyfin-plugins/main/packages/Jellyfin.Plugin.U_0.0.1.5.zip",
-        "checksum": "e262296e191da14ef0ff71d80a5ff23b",
-        "timestamp": "2026-12-10T14:42:58.0000000Z"
+        "sourceUrl": "https://raw.githubusercontent.com/jontylovell/jellyfin-plugins/main/packages/Jellyfin.Plugin.U_0.0.1.6.zip",
+        "checksum": "0c98f08f258298f95eaefb0595688032",
+        "timestamp": "2026-12-11T14:52:33.0000000Z"
       }
     ]
   }
